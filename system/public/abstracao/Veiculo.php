@@ -1,0 +1,18 @@
+<?php 
+abstract class Veiculo
+{
+    protected string $marca;
+    protected string $modelo;
+    protected int $ano;
+
+    public function __construct(string $marca, string $modelo, int $ano)
+    {
+        $this->marca = $marca;
+        $this->modelo = $modelo;
+        $this->ano = $ano;
+    }
+
+    abstract public function acelerar();
+
+    abstract public function freiar();
+}
